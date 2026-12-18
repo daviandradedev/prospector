@@ -1,0 +1,17 @@
+node_modules
+.next
+out
+build
+coverage
+.DS_Store
+next-env.d.ts
+*.tsbuildinfo
+.env
+.env.local
+.env.*.local
+*.log
+.vercel
+.agents/
+.cursor/
+AGENTS.md
+CLAUDE.md
